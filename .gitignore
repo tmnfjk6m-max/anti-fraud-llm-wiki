@@ -1,0 +1,7 @@
+.DS_Store
+*.mp4
+*.wav
+*.mp3
+*.aiff
+node_modules/
+__pycache__/
